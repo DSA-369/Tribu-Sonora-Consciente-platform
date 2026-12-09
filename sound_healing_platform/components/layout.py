@@ -298,15 +298,16 @@ def plantilla_tribu(contenido_central: rx.Component, pagina_activa: str) -> rx.C
                             rx.vstack(
                                 # Enlaces conectados a las páginas de Paquetes y Horarios
                                 rx.link(
-                                    rx.text("Precios - Paquetes de sesiones - Membresías", color="#2C3639", size="3", cursor="pointer", _hover={"color": "#A27B5C"}, white_space=rx.breakpoints(initial="normal", md="nowrap"), on_click=State.cerrar_menu_sesiones),
-                                    href="/sesiones/paquetes",
-                                    text_decoration="none"
-                                ),
-                                rx.link(
                                     rx.text("Horario de sesiones", color="#2C3639", size="3", cursor="pointer", _hover={"color": "#A27B5C"}, white_space=rx.breakpoints(initial="normal", md="nowrap"), on_click=State.cerrar_menu_sesiones),
                                     href="/sesiones/horario",
                                     text_decoration="none"
                                 ),
+                                rx.link(
+                                    rx.text("Precios - Paquetes de sesiones - Membresías", color="#2C3639", size="3", cursor="pointer", _hover={"color": "#A27B5C"}, white_space=rx.breakpoints(initial="normal", md="nowrap"), on_click=State.cerrar_menu_sesiones),
+                                    href="/sesiones/paquetes",
+                                    text_decoration="none"
+                                ),
+                                
                                 background_color="#FAF6F0",
                                 border="1px solid #2C3639",
                                 padding="16px 24px",
